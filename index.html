@@ -30,6 +30,13 @@
         mengurai materi pembelajaran, serta memahami berbagai wawasan seputar dunia pendidikan.
       </p>
       <a href="#topik" class="btn-primary">Mulai Jelajahi Topik</a>
+
+      <!-- Kontrol Background -->
+      <div class="bg-controls" style="margin-top: 16px;">
+        <input type="file" id="bg-upload" accept="image/*" hidden />
+        <button type="button" id="btn-change-bg" class="filter-btn">Ganti Background</button>
+        <button type="button" id="btn-reset-bg" class="filter-btn" style="display: none;">Reset Background</button>
+      </div>
     </section>
 
     <!-- Daftar Topik -->
@@ -38,11 +45,11 @@
         <div class="section-header">
           <h2>Topik Pilihan</h2>
           <div class="filters">
-            <button class="filter-btn active" data-filter="semua">Semua</button>
-            <button class="filter-btn" data-filter="materi">Materi Belajar</button>
-            <button class="filter-btn" data-filter="teknologi">Teknologi Pendidikan</button>
-            <button class="filter-btn" data-filter="karakter">Karakter &amp; Psikologi</button>
-            <button class="filter-btn" data-filter="wawasan">Wawasan &amp; Sejarah</button>
+            <button type="button" class="filter-btn active" data-filter="semua">Semua</button>
+            <button type="button" class="filter-btn" data-filter="materi">Materi Belajar</button>
+            <button type="button" class="filter-btn" data-filter="teknologi">Teknologi Pendidikan</button>
+            <button type="button" class="filter-btn" data-filter="karakter">Karakter &amp; Psikologi</button>
+            <button type="button" class="filter-btn" data-filter="wawasan">Wawasan &amp; Sejarah</button>
           </div>
         </div>
 
@@ -53,7 +60,7 @@
               <h3>Mengenal Urutan Planet di Tata Surya</h3>
               <p>Memahami ciri utama setiap planet dan perbedaan planet dalam serta planet luar.</p>
             </div>
-            <a href="#" class="card-link">Baca selengkapnya &rarr;</a>
+            <a href="#tentang" class="card-link">Baca selengkapnya &rarr;</a>
           </article>
 
           <article class="card" data-category="teknologi">
@@ -62,7 +69,7 @@
               <h3>Belajar Lebih Hidup Lewat Media Interaktif</h3>
               <p>Bagaimana alat bantu visual dan media digital memudahkan pemahaman konsep abstrak.</p>
             </div>
-            <a href="#" class="card-link">Baca selengkapnya &rarr;</a>
+            <a href="#tentang" class="card-link">Baca selengkapnya &rarr;</a>
           </article>
 
           <article class="card" data-category="karakter">
@@ -71,7 +78,7 @@
               <h3>Membangun Kebiasaan Membaca Tanpa Memaksa</h3>
               <p>Pendekatan psikologis sederhana untuk menumbuhkan rasa ingin tahu dan fokus belajar.</p>
             </div>
-            <a href="#" class="card-link">Baca selengkapnya &rarr;</a>
+            <a href="#tentang" class="card-link">Baca selengkapnya &rarr;</a>
           </article>
 
           <article class="card" data-category="wawasan">
@@ -80,7 +87,7 @@
               <h3>Jejak Transformasi Cara Belajar dari Masa ke Masa</h3>
               <p>Mengenal perubahan sistem dan arah dunia pendidikan hingga era pembelajaran modern.</p>
             </div>
-            <a href="#" class="card-link">Baca selengkapnya &rarr;</a>
+            <a href="#tentang" class="card-link">Baca selengkapnya &rarr;</a>
           </article>
         </div>
       </div>
@@ -106,7 +113,7 @@
 
   <script>
     // 1. Fitur Filter Kategori Topik
-    const filterButtons = document.querySelectorAll('.filter-btn');
+    const filterButtons = document.querySelectorAll('.filter-btn[data-filter]');
     const cards = document.querySelectorAll('.card');
 
     filterButtons.forEach((btn) => {
@@ -136,7 +143,6 @@
       if (btnResetBg) btnResetBg.style.display = 'inline-block';
     }
 
-    // Muat background tersimpan jika sebelumnya pernah diganti
     const savedBg = localStorage.getItem('teras_didik_custom_bg');
     if (savedBg) {
       terapkanBackground(savedBg);
