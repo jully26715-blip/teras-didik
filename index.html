@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Teras Didik — Ruang eksplorasi ilmu pengetahuan, materi pembelajaran, teknologi edukasi, karakter belajar, serta wawasan dunia pendidikan." />
+  <title>Teras Didik — Membahas Seputar Dunia Pendidikan</title>
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container nav-wrap">
+      <a href="#" class="brand">Teras Didik<span>.</span></a>
+      <nav>
+        <a href="#topik">Topik</a>
+        <a href="#tentang">Tentang</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero -->
+    <section class="hero">
+      <span class="badge">Teras Didik sebagai ruang belajar</span>
+      <h1>Eksplorasi ilmu pengetahuan dan perluas wawasan</h1>
+      <p>
+        Selamat datang di <strong>Teras Didik</strong>. Tempat eksplorasi pengetahuan,
+        mengurai materi pembelajaran, serta memahami berbagai wawasan seputar dunia pendidikan.
+      </p>
+      <a href="#topik" class="btn-primary">Mulai Jelajahi Topik</a>
+    </section>
+
+    <!-- Daftar Topik -->
+    <section id="topik">
+      <div class="panel-glass">
+        <div class="section-header">
+          <h2>Topik Pilihan</h2>
+          <div class="filters">
+            <button class="filter-btn active" data-filter="semua">Semua</button>
+            <button class="filter-btn" data-filter="materi">Materi Belajar</button>
+            <button class="filter-btn" data-filter="teknologi">Teknologi Pendidikan</button>
+            <button class="filter-btn" data-filter="karakter">Karakter &amp; Psikologi</button>
+            <button class="filter-btn" data-filter="wawasan">Wawasan &amp; Sejarah</button>
+          </div>
+        </div>
+
+        <div class="grid" id="topic-grid">
+          <article class="card" data-category="materi">
+            <div>
+              <div class="card-tag">Materi Belajar</div>
+              <h3>Mengenal Urutan Planet di Tata Surya</h3>
+              <p>Memahami ciri utama setiap planet dan perbedaan planet dalam serta planet luar.</p>
+            </div>
+            <a href="#" class="card-link">Baca selengkapnya &rarr;</a>
+          </article>
+
+          <article class="card" data-category="teknologi">
+            <div>
+              <div class="card-tag">Teknologi Pendidikan</div>
+              <h3>Belajar Lebih Hidup Lewat Media Interaktif</h3>
+              <p>Bagaimana alat bantu visual dan media digital memudahkan pemahaman konsep abstrak.</p>
+            </div>
+            <a href="#" class="card-link">Baca selengkapnya &rarr;</a>
+          </article>
+
+          <article class="card" data-category="karakter">
+            <div>
+              <div class="card-tag">Karakter &amp; Psikologi</div>
+              <h3>Membangun Kebiasaan Membaca Tanpa Memaksa</h3>
+              <p>Pendekatan psikologis sederhana untuk menumbuhkan rasa ingin tahu dan fokus belajar.</p>
+            </div>
+            <a href="#" class="card-link">Baca selengkapnya &rarr;</a>
+          </article>
+
+          <article class="card" data-category="wawasan">
+            <div>
+              <div class="card-tag">Wawasan &amp; Sejarah</div>
+              <h3>Jejak Transformasi Cara Belajar dari Masa ke Masa</h3>
+              <p>Mengenal perubahan sistem dan arah dunia pendidikan hingga era pembelajaran modern.</p>
+            </div>
+            <a href="#" class="card-link">Baca selengkapnya &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tentang -->
+    <section id="tentang">
+      <div class="about-box">
+        <strong class="about-title">Tentang Teras Didik</strong>
+        <p class="about-desc">
+          Web ini dibuat sebagai ruang belajar terbuka untuk mengeksplorasi materi pembelajaran,
+          teknologi dan transformasi pendidikan, sejarah, serta pembentukan karakter belajar secara runtut dan nyaman dibaca.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      &copy; 2026 Teras Didik. Dibuat dengan penuh rasa ingin tahu.
+    </div>
+  </footer>
+
+  <script>
+    // 1. Fitur Filter Kategori Topik
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const cards = document.querySelectorAll('.card');
+
+    filterButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        filterButtons.forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+
+        const selected = btn.getAttribute('data-filter');
+        cards.forEach((card) => {
+          const category = card.getAttribute('data-category');
+          if (selected === 'semua' || category === selected) {
+            card.style.display = 'flex';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      });
+    });
+
+    // 2. Fitur Ganti & Simpan Gambar Background Sendiri
+    const bgUpload = document.getElementById('bg-upload');
+    const btnChangeBg = document.getElementById('btn-change-bg');
+    const btnResetBg = document.getElementById('btn-reset-bg');
+
+    function terapkanBackground(imageData) {
+      document.documentElement.style.setProperty('--custom-bg', `url("${imageData}")`);
+      if (btnResetBg) btnResetBg.style.display = 'inline-block';
+    }
+
+    // Muat background tersimpan jika sebelumnya pernah diganti
+    const savedBg = localStorage.getItem('teras_didik_custom_bg');
+    if (savedBg) {
+      terapkanBackground(savedBg);
+    }
+
+    if (btnChangeBg && bgUpload) {
+      btnChangeBg.addEventListener('click', () => {
+        bgUpload.click();
+      });
+
+      bgUpload.addEventListener('change', (e) => {
+        const file = e.target.files[0];
+        if (!file) return;
+
+        const reader = new FileReader();
+        reader.onload = function (event) {
+          const imageData = event.target.result;
+          terapkanBackground(imageData);
+          try {
+            localStorage.setItem('teras_didik_custom_bg', imageData);
+          } catch (err) {
+            console.warn('Gambar diterapkan untuk sesi saat ini.');
+          }
+        };
+        reader.readAsDataURL(file);
+      });
+    }
+
+    if (btnResetBg) {
+      btnResetBg.addEventListener('click', () => {
+        document.documentElement.style.removeProperty('--custom-bg');
+        localStorage.removeItem('teras_didik_custom_bg');
+        if (bgUpload) bgUpload.value = '';
+        btnResetBg.style.display = 'none';
+      });
+    }
+  </script>
+</body>
+</html>
