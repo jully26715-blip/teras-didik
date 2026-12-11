@@ -3,49 +3,96 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Teras Didik — Ruang eksplorasi ilmu pengetahuan, materi pembelajaran, teknologi edukasi, karakter belajar, serta wawasan dunia pendidikan." />
-  <title>Teras Didik — Membahas Seputar Dunia Pendidikan</title>
+  <meta name="description" content="Teras Didik — Ruang eksplorasi ilmu pengetahuan, materi pembelajaran, teknologi pendidikan, karakter belajar, serta wawasan dan sejarah pendidikan." />
+  <meta name="robots" content="index, follow" />
+  <title>Teras Didik — Referensi Materi Pembelajaran, Teknologi &amp; Wawasan Pendidikan</title>
+
+  <link rel="canonical" href="https://jully26715-blip.github.io/teras-didik/" />
   <link rel="stylesheet" href="index.css" />
   <meta name="google-site-verification" content="7SpkJO-SnvFpn0Uu2oxgMqSf8Slfaz51zvwRQs0m50s" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="id_ID" />
+  <meta property="og:site_name" content="Teras Didik" />
+  <meta property="og:title" content="Teras Didik — Membahas Seputar Dunia Pendidikan" />
+  <meta property="og:description" content="Ruang belajar terbuka untuk mengeksplorasi materi pembelajaran, teknologi pendidikan, karakter belajar, serta wawasan dan sejarah pendidikan." />
+  <meta property="og:url" content="https://jully26715-blip.github.io/teras-didik/" />
+
+  <!-- Data Terstruktur Schema.org (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://jully26715-blip.github.io/teras-didik/#website",
+        "name": "Teras Didik",
+        "url": "https://jully26715-blip.github.io/teras-didik/",
+        "inLanguage": "id-ID",
+        "description": "Ruang eksplorasi ilmu pengetahuan, materi pembelajaran, teknologi pendidikan, karakter belajar, serta wawasan dan sejarah pendidikan."
+      },
+      {
+        "@type": "ItemList",
+        "name": "Topik Pilihan Teras Didik",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Mengenal Urutan Planet di Tata Surya"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Belajar Lebih Hidup Lewat Media Interaktif"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Membangun Kebiasaan Membaca Tanpa Memaksa"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Jejak Transformasi Cara Belajar dari Masa ke Masa"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
 
   <!-- Header -->
   <header>
     <div class="container nav-wrap">
-      <a href="#" class="brand">Teras Didik<span>.</span></a>
-      <nav>
+      <a href="index.html" class="brand">Teras Didik<span>.</span></a>
+      <nav aria-label="Navigasi utama">
         <a href="#topik">Topik</a>
-        <a href="#tentang">Tentang</a>
+        <a href="tentang.html">Tentang</a>
       </nav>
     </div>
   </header>
 
   <main class="container">
     <!-- Hero -->
-    <section class="hero">
+    <section class="hero" aria-labelledby="hero-heading">
       <span class="badge">Teras Didik sebagai ruang belajar</span>
-      <h1>Eksplorasi ilmu pengetahuan dan perluas wawasan</h1>
+      <h1 id="hero-heading">Eksplorasi ilmu pengetahuan dan perluas wawasan</h1>
       <p>
         Selamat datang di <strong>Teras Didik</strong>. Tempat eksplorasi pengetahuan,
         mengurai materi pembelajaran, serta memahami berbagai wawasan seputar dunia pendidikan.
       </p>
       <a href="#topik" class="btn-primary">Mulai Jelajahi Topik</a>
-
-      <!-- Kontrol Background -->
-      <div class="bg-controls" style="margin-top: 16px;">
-        <input type="file" id="bg-upload" accept="image/*" hidden />
-        <button type="button" id="btn-change-bg" class="filter-btn">Ganti Background</button>
-        <button type="button" id="btn-reset-bg" class="filter-btn" style="display: none;">Reset Background</button>
-      </div>
     </section>
 
     <!-- Daftar Topik -->
-    <section id="topik">
+    <section id="topik" aria-labelledby="topik-heading">
       <div class="panel-glass">
         <div class="section-header">
-          <h2>Topik Pilihan</h2>
-          <div class="filters">
+          <h2 id="topik-heading">Topik Pilihan</h2>
+          <div class="filters" role="group" aria-label="Filter kategori topik">
             <button type="button" class="filter-btn active" data-filter="semua">Semua</button>
             <button type="button" class="filter-btn" data-filter="materi">Materi Belajar</button>
             <button type="button" class="filter-btn" data-filter="teknologi">Teknologi Pendidikan</button>
@@ -61,7 +108,7 @@
               <h3>Mengenal Urutan Planet di Tata Surya</h3>
               <p>Memahami ciri utama setiap planet dan perbedaan planet dalam serta planet luar.</p>
             </div>
-            <a href="#tentang" class="card-link">Baca selengkapnya &rarr;</a>
+            <a href="#topik" class="card-link">Pelajari topik &rarr;</a>
           </article>
 
           <article class="card" data-category="teknologi">
@@ -70,7 +117,7 @@
               <h3>Belajar Lebih Hidup Lewat Media Interaktif</h3>
               <p>Bagaimana alat bantu visual dan media digital memudahkan pemahaman konsep abstrak.</p>
             </div>
-            <a href="#tentang" class="card-link">Baca selengkapnya &rarr;</a>
+            <a href="#topik" class="card-link">Pelajari topik &rarr;</a>
           </article>
 
           <article class="card" data-category="karakter">
@@ -79,7 +126,7 @@
               <h3>Membangun Kebiasaan Membaca Tanpa Memaksa</h3>
               <p>Pendekatan psikologis sederhana untuk menumbuhkan rasa ingin tahu dan fokus belajar.</p>
             </div>
-            <a href="#tentang" class="card-link">Baca selengkapnya &rarr;</a>
+            <a href="#topik" class="card-link">Pelajari topik &rarr;</a>
           </article>
 
           <article class="card" data-category="wawasan">
@@ -88,20 +135,21 @@
               <h3>Jejak Transformasi Cara Belajar dari Masa ke Masa</h3>
               <p>Mengenal perubahan sistem dan arah dunia pendidikan hingga era pembelajaran modern.</p>
             </div>
-            <a href="#tentang" class="card-link">Baca selengkapnya &rarr;</a>
+            <a href="#topik" class="card-link">Pelajari topik &rarr;</a>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Tentang -->
-    <section id="tentang">
+    <!-- Ringkasan Tentang di Beranda -->
+    <section id="tentang-ringkas" aria-labelledby="tentang-ringkas-heading">
       <div class="about-box">
-        <strong class="about-title">Tentang Teras Didik</strong>
+        <h2 id="tentang-ringkas-heading" class="about-title">Tentang Teras Didik</h2>
         <p class="about-desc">
           Web ini dibuat sebagai ruang belajar terbuka untuk mengeksplorasi materi pembelajaran,
           teknologi dan transformasi pendidikan, sejarah, serta pembentukan karakter belajar secara runtut dan nyaman dibaca.
         </p>
+        <a href="tentang.html" class="card-link">Selengkapnya tentang Teras Didik &rarr;</a>
       </div>
     </section>
   </main>

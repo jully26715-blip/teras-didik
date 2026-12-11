@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Kontak Teras Didik — Kirimkan kritik, saran topik, maupun masukan untuk pengembangan ruang referensi pendidikan Teras Didik." />
+  <meta name="robots" content="index, follow" />
+  <title>Kontak Teras Didik — Saran &amp; Masukan Pembaca</title>
+
+  <link rel="canonical" href="https://jully26715-blip.github.io/teras-didik/kontak.html" />
+  <link rel="stylesheet" href="index.css" />
+
+  <style>
+    :root {
+      --bg-page: #ffffff;
+      --bg-card: #ffffff;
+      --text-primary: #0f172a;
+      --text-secondary: #334155;
+      --accent: #0284c7;
+      --accent-dark: #0369a1;
+      --accent-soft: #e0f2fe;
+      --border-color: #cbd5e1;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-primary);
+      line-height: 1.75;
+      padding: 2rem 1rem;
+      min-height: 100vh;
+    }
+
+    .contact-container {
+      max-width: 720px;
+      margin: 2rem auto;
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 18px;
+      padding: 2.25rem;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.04);
+    }
+
+    .back-link {
+      display: inline-block;
+      color: var(--accent-dark);
+      font-weight: 600;
+      text-decoration: none;
+      margin-bottom: 1.25rem;
+    }
+
+    .back-link:hover {
+      text-decoration: underline;
+    }
+
+    h1 {
+      font-size: 1.75rem;
+      margin-bottom: 0.75rem;
+      color: var(--text-primary);
+    }
+
+    p {
+      color: var(--text-secondary);
+      margin-bottom: 1.25rem;
+    }
+
+    .info-box {
+      background-color: var(--accent-soft);
+      border: 1px solid #bae6fd;
+      border-radius: 12px;
+      padding: 1.15rem 1.35rem;
+      margin-bottom: 1.5rem;
+      color: var(--text-primary);
+    }
+
+    .form-group {
+      margin-bottom: 1.1rem;
+    }
+
+    label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 0.35rem;
+      color: var(--text-primary);
+    }
+
+    input,
+    textarea {
+      width: 100%;
+      padding: 0.7rem 0.85rem;
+      border: 1px solid var(--border-color);
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 0.98rem;
+      color: var(--text-primary);
+    }
+
+    input:focus,
+    textarea:focus {
+      outline: 2px solid var(--accent);
+      border-color: var(--accent);
+    }
+
+    textarea {
+      min-height: 130px;
+      resize: vertical;
+    }
+
+    .btn-submit {
+      background-color: var(--accent);
+      color: #ffffff;
+      border: none;
+      border-radius: 10px;
+      padding: 0.75rem 1.35rem;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .btn-submit:hover {
+      background-color: var(--accent-dark);
+    }
+
+    .note {
+      margin-top: 1rem;
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+    }
+  </style>
+</head>
+<body>
+
+  <main class="contact-container">
+    <a href="tentang.html" class="back-link">&larr; Kembali ke Halaman Tentang</a>
+
+    <h1>Kontak &amp; Saran Teras Didik</h1>
+    <p>
+      Punya usulan topik pembelajaran, masukan untuk pengembangan <strong>Teras Didik</strong>,
+      atau pesan yang ingin disampaikan? Silakan tulis melalui formulir atau kanal kontak di bawah ini.
+    </p>
+
+    <div class="info-box">
+      <strong>Kanal Kontak:</strong> Ganti alamat email di bawah dengan email aktif pengelola web—misalnya
+      <em>terasdidik.kontak@contoh.com</em>—atau hubungkan formulir ini dengan layanan formulir statis seperti Formspree.
+    </div>
+
+    <form action="mailto:terasdidik.kontak@contoh.com" method="post" enctype="text/plain">
+      <div class="form-group">
+        <label for="nama">Nama</label>
+        <input type="text" id="nama" name="Nama" placeholder="Tulis nama Anda" required />
+      </div>
+
+      <div class="form-group">
+        <label for="topik-saran">Usulan Topik / Subjek</label>
+        <input type="text" id="topik-saran" name="Subjek" placeholder="Contoh: Saran materi IPA atau teknologi belajar" required />
+      </div>
+
+      <div class="form-group">
+        <label for="pesan">Pesan atau Masukan</label>
+        <textarea id="pesan" name="Pesan" placeholder="Tulis kritik, saran, atau pesan Anda..." required></textarea>
+      </div>
+
+      <button type="submit" class="btn-submit">Kirim Pesan</button>
+    </form>
+
+    <p class="note">
+      Catatan: Tombol <em>Kirim Pesan</em> dengan <code>mailto:</code> akan membuka aplikasi email bawaan perangkat pengunjung. Jika ingin pesan langsung terkirim di halaman tanpa membuka aplikasi email, formulir bisa dihubungkan ke layanan formulir web.
+    </p>
+  </main>
+
+</body>
+</html>

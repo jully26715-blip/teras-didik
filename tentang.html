@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tentang Teras Didik — Referensi Materi, Teknologi, Karakter &amp; Sejarah Pendidikan</title>
+
+  <!-- SEO Meta Dasar -->
+  <meta
+    name="description"
+    content="Kenali Teras Didik, ruang baca dan referensi pendidikan yang membahas materi pembelajaran, teknologi pendidikan, karakter, serta sejarah dan tokoh pendidikan."
+  />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://jully26715-blip.github.io/teras-didik/tentang.html" />
+
+  <!-- Open Graph (Tampilan saat dibagikan) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="id_ID" />
+  <meta property="og:site_name" content="Teras Didik" />
+  <meta property="og:title" content="Tentang Teras Didik — Ruang Referensi Dunia Pendidikan" />
+  <meta
+    property="og:description"
+    content="Website referensi pendidikan dengan empat ruang lingkup: materi pembelajaran, teknologi pendidikan, karakter, serta sejarah dan tokoh pendidikan."
+  />
+  <meta property="og:url" content="https://jully26715-blip.github.io/teras-didik/tentang.html" />
+
+  <!-- Data Terstruktur Schema.org (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AboutPage",
+    "name": "Tentang Teras Didik",
+    "url": "https://jully26715-blip.github.io/teras-didik/tentang.html",
+    "inLanguage": "id-ID",
+    "description": "Halaman tentang website Teras Didik yang menyajikan referensi seputar materi pembelajaran, teknologi pendidikan, karakter, serta sejarah dan tokoh pendidikan.",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "Teras Didik",
+      "url": "https://jully26715-blip.github.io/teras-didik/"
+    }
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg-page: #ffffff;
+      --bg-card: #ffffff;
+      --text-primary: #0f172a;
+      --text-secondary: #334155;
+      --accent: #0284c7;
+      --accent-dark: #0369a1;
+      --accent-soft: #e0f2fe;
+      --border-color: #cbd5e1;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-primary);
+      line-height: 1.75;
+      padding: 2rem 1rem;
+      min-height: 100vh;
+    }
+
+    .about-container {
+      max-width: 820px;
+      margin: 0 auto;
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 18px;
+      padding: 2.5rem;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.04);
+    }
+
+    .top-nav {
+      margin-bottom: 1.25rem;
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      color: var(--accent-dark);
+      font-weight: 600;
+      font-size: 0.95rem;
+      text-decoration: none;
+    }
+
+    .back-link:hover {
+      text-decoration: underline;
+    }
+
+    .about-header {
+      border-bottom: 2px solid var(--accent-soft);
+      padding-bottom: 1.25rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .about-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      background-color: var(--accent-soft);
+      color: var(--accent-dark);
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 0.35rem 0.85rem;
+      border-radius: 999px;
+      margin-bottom: 0.65rem;
+    }
+
+    .about-header h1 {
+      font-size: 1.85rem;
+      color: var(--text-primary);
+      line-height: 1.3;
+    }
+
+    .hero-figure {
+      margin: 0 0 1.75rem;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid var(--border-color);
+      background-color: #ffffff;
+    }
+
+    .hero-illustration {
+      display: block;
+      width: 100%;
+      height: auto;
+      max-height: 260px;
+    }
+
+    .hero-figure figcaption {
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+      padding: 0.65rem 1rem;
+      background-color: #f8fafc;
+      border-top: 1px solid var(--border-color);
+    }
+
+    .greeting {
+      font-weight: 600;
+      color: var(--accent-dark);
+      margin-bottom: 1rem;
+    }
+
+    p {
+      color: var(--text-secondary);
+      margin-bottom: 1.15rem;
+      text-align: justify;
+    }
+
+    h2 {
+      font-size: 1.25rem;
+      color: var(--text-primary);
+      margin: 1.75rem 0 1rem;
+    }
+
+    .scope-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1rem;
+      margin: 1.25rem 0 1.75rem;
+    }
+
+    .scope-card {
+      background-color: #ffffff;
+      border: 1px solid #dbeafe;
+      border-left: 4px solid var(--accent);
+      border-radius: 12px;
+      padding: 1.1rem 1.25rem;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .scope-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 16px rgba(2, 132, 199, 0.08);
+    }
+
+    .scope-card h3 {
+      font-size: 1.05rem;
+      color: var(--accent-dark);
+      margin-bottom: 0.35rem;
+    }
+
+    .scope-card p {
+      font-size: 0.95rem;
+      margin-bottom: 0;
+      text-align: left;
+    }
+
+    .contact-box {
+      background-color: var(--accent-soft);
+      border: 1px solid #bae6fd;
+      border-radius: 12px;
+      padding: 1.25rem 1.5rem;
+      margin-top: 1.75rem;
+    }
+
+    .contact-box p {
+      margin-bottom: 0;
+      color: var(--text-primary);
+      text-align: left;
+    }
+
+    .contact-box a {
+      color: var(--accent-dark);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .contact-box a:hover {
+      text-decoration: underline;
+    }
+
+    .closing-apology {
+      margin-top: 1.5rem;
+      padding-top: 1.25rem;
+      border-top: 1px dashed #93c5fd;
+      font-style: italic;
+      color: var(--text-secondary);
+      text-align: left;
+    }
+
+    .cat-footer-mark {
+      margin-top: 1rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      font-size: 0.9rem;
+      color: var(--accent-dark);
+      font-weight: 500;
+    }
+
+    @media (max-width: 600px) {
+      .about-container {
+        padding: 1.5rem;
+      }
+
+      .about-header h1 {
+        font-size: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <main class="about-container">
+    <div class="top-nav">
+      <a href="index.html" class="back-link">&larr; Kembali ke Beranda</a>
+    </div>
+
+    <header class="about-header">
+      <span class="about-badge">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M5 9L7.5 4L10.5 8.2C11.5 8 12.5 8 13.5 8.2L16.5 4L19 9C20.2 10.6 20.5 13 19.5 15.5C18.3 18.4 15.3 20 12 20C8.7 20 5.7 18.4 4.5 15.5C3.5 13 3.8 10.6 5 9Z" fill="#0284c7"/>
+          <circle cx="9.5" cy="13" r="1.1" fill="#ffffff"/>
+          <circle cx="14.5" cy="13" r="1.1" fill="#ffffff"/>
+          <path d="M10.8 15.4C11.5 16.1 12.5 16.1 13.2 15.4" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round"/>
+        </svg>
+        Tentang Website
+      </span>
+      <h1>Selamat Datang di Teras Didik</h1>
+    </header>
+
+    <figure class="hero-figure">
+      <svg class="hero-illustration" viewBox="0 0 800 250" role="img" aria-label="Ilustrasi kucing kecil membaca buku terbuka di bawah meja belajar dengan nuansa biru">
+        <rect width="800" height="250" fill="#ffffff" />
+        <circle cx="130" cy="55" r="45" fill="#e0f2fe" opacity="0.8" />
+        <circle cx="670" cy="65" r="55" fill="#e0f2fe" opacity="0.7" />
+
+        <!-- Meja belajar biru -->
+        <rect x="210" y="92" width="380" height="14" rx="6" fill="#0369a1" />
+        <rect x="240" y="106" width="14" height="114" rx="4" fill="#0284c7" />
+        <rect x="546" y="106" width="14" height="114" rx="4" fill="#0284c7" />
+
+        <!-- Tumpukan buku di atas meja -->
+        <rect x="275" y="78" width="76" height="14" rx="3" fill="#38bdf8" />
+        <rect x="282" y="65" width="62" height="13" rx="3" fill="#0ea5e9" />
+
+        <!-- Kucing kecil di bawah meja -->
+        <ellipse cx="400" cy="222" rx="95" ry="9" fill="#e0f2fe" />
+        <!-- Telinga kucing -->
+        <polygon points="374,148 382,126 394,144" fill="#0284c7" />
+        <polygon points="426,148 418,126 406,144" fill="#0284c7" />
+        <!-- Kepala kucing -->
+        <circle cx="400" cy="158" r="22" fill="#38bdf8" />
+        <!-- Mata & hidung -->
+        <circle cx="392" cy="156" r="2.5" fill="#0f172a" />
+        <circle cx="408" cy="156" r="2.5" fill="#0f172a" />
+        <polygon points="400,160 397,164 403,164" fill="#0369a1" />
+        <path d="M395 167Q400 171 405 167" stroke="#0f172a" stroke-width="1.6" fill="none" stroke-linecap="round" />
+
+        <!-- Badan & buku terbuka -->
+        <ellipse cx="400" cy="196" rx="26" ry="20" fill="#38bdf8" />
+        <path d="M366 184L400 190L434 184L434 212L400 218L366 212Z" fill="#ffffff" stroke="#0284c7" stroke-width="2" />
+        <line x1="400" y1="190" x2="400" y2="218" stroke="#0284c7" stroke-width="2" />
+      </svg>
+      <figcaption>Ruang baca dan referensi pendidikan Teras Didik.</figcaption>
+    </figure>
+
+    <section>
+      <p class="greeting">Assalamu’alaikum warahmatullahi wabarakatuh.</p>
+
+      <p>
+        Puji dan syukur senantiasa saya panjatkan ke hadirat Allah SWT karena atas rahmat dan karunia-Nya
+        website ini dapat dikembangkan. Terima kasih yang tulus juga saya sampaikan kepada ayahanda,
+        ibunda, serta saudara tercinta atas doa dan dukungan yang membuat saya terus melangkah dan
+        mencoba hingga hari ini.
+      </p>
+
+      <h2>Ruang Lingkup Teras Didik</h2>
+      <p>
+        <strong>Teras Didik</strong> hadir sebagai ruang baca dan referensi seputar dunia pendidikan
+        yang berfokus pada empat ruang lingkup utama:
+      </p>
+
+      <div class="scope-grid">
+        <article class="scope-card">
+          <h3>1. Materi Pembelajaran</h3>
+          <p>Rangkuman dan bahan belajar yang disusun agar lebih mudah dipahami.</p>
+        </article>
+
+        <article class="scope-card">
+          <h3>2. Teknologi Pendidikan</h3>
+          <p>Gagasan dan pemanfaatan media, perangkat, serta inovasi digital dalam proses belajar mengajar.</p>
+        </article>
+
+        <article class="scope-card">
+          <h3>3. Karakter</h3>
+          <p>Penguatan nilai, sikap, dan pembiasaan positif dalam keseharian.</p>
+        </article>
+
+        <article class="scope-card">
+          <h3>4. Sejarah dan Tokoh Pendidikan</h3>
+          <p>Perjalanan pemikiran serta keteladanan tokoh yang membentuk dunia pendidikan.</p>
+        </article>
+      </div>
+
+      <h2>Tujuan dan Komitmen Referensi</h2>
+      <p>
+        Website ini ditujukan sebagai referensi bagi masyarakat luas—baik siswa, mahasiswa kependidikan,
+        guru, orang tua, maupun pembaca umum yang ingin memperkaya wawasan pendidikan. Dalam
+        penyusunannya, <strong>Teras Didik</strong> berupaya menghadirkan tulisan yang runtut, bahasa
+        yang komunikatif, serta merujuk pada sumber atau pustaka yang relevan agar informasi yang
+        dibagikan dapat dipertanggungjawabkan.
+      </p>
+
+      <p>
+        Dengan hadirnya <strong>Teras Didik</strong>, penulis berharap pembaca dapat menemukan bacaan
+        yang bermanfaat, memperluas sudut pandang, dan menjaga semangat belajar.
+      </p>
+    </section>
+
+    <aside class="contact-box">
+      <p>
+        <strong>Saran &amp; Masukan:</strong> Kritik, saran topik, maupun pesan dari pembaca sangat
+        terbuka untuk disampaikan melalui <a href="kontak.html">halaman kontak</a> yang tersedia di
+        website ini demi pengembangan <strong>Teras Didik</strong> ke depannya.
+      </p>
+    </aside>
+
+    <p class="closing-apology">
+      Akhir kata, saya memohon maaf apabila dalam penyajian tulisan, kelengkapan materi, maupun
+      pengembangan website ini masih terdapat kekurangan atau kekeliruan.
+    </p>
+
+    <div class="cat-footer-mark">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path d="M5 9L7.5 4L10.5 8.2C11.5 8 12.5 8 13.5 8.2L16.5 4L19 9C20.2 10.6 20.5 13 19.5 15.5C18.3 18.4 15.3 20 12 20C8.7 20 5.7 18.4 4.5 15.5C3.5 13 3.8 10.6 5 9Z" fill="#0284c7"/>
+        <circle cx="9.5" cy="13" r="1.1" fill="#ffffff"/>
+        <circle cx="14.5" cy="13" r="1.1" fill="#ffffff"/>
+      </svg>
+      <span>Teras Didik — Teman baca &amp; belajar</span>
+    </div>
+  </main>
+
+</body>
+</html>

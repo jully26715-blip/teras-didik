@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jully26715-blip.github.io/teras-didik/sitemap.xml
