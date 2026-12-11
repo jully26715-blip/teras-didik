@@ -19,48 +19,151 @@
   <meta property="og:description" content="Ruang belajar terbuka untuk mengeksplorasi materi pembelajaran, teknologi pendidikan, karakter belajar, serta wawasan dan sejarah pendidikan." />
   <meta property="og:url" content="https://jully26715-blip.github.io/teras-didik/" />
 
-  <!-- Data Terstruktur Schema.org (JSON-LD) -->
-  <script type="application/ld+json">
+  <!-- Data Terstruktur Schema.org (Akan diperbarui otomatis oleh script) -->
+  <script type="application/ld+json" id="seo-schema">
   {
     "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "WebSite",
-        "@id": "https://jully26715-blip.github.io/teras-didik/#website",
-        "name": "Teras Didik",
-        "url": "https://jully26715-blip.github.io/teras-didik/",
-        "inLanguage": "id-ID",
-        "description": "Ruang eksplorasi ilmu pengetahuan, materi pembelajaran, teknologi pendidikan, karakter belajar, serta wawasan dan sejarah pendidikan."
-      },
-      {
-        "@type": "ItemList",
-        "name": "Topik Pilihan Teras Didik",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Mengenal Urutan Planet di Tata Surya"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Belajar Lebih Hidup Lewat Media Interaktif"
-          },
-          {
-            "@type": "ListItem",
-            "position": 3,
-            "name": "Membangun Kebiasaan Membaca Tanpa Memaksa"
-          },
-          {
-            "@type": "ListItem",
-            "position": 4,
-            "name": "Jejak Transformasi Cara Belajar dari Masa ke Masa"
-          }
-        ]
-      }
-    ]
+    "@type": "WebSite",
+    "@id": "https://jully26715-blip.github.io/teras-didik/#website",
+    "name": "Teras Didik",
+    "url": "https://jully26715-blip.github.io/teras-didik/",
+    "inLanguage": "id-ID",
+    "description": "Ruang eksplorasi ilmu pengetahuan, materi pembelajaran, teknologi pendidikan, karakter belajar, serta wawasan dan sejarah pendidikan."
   }
   </script>
+
+  <!-- Gaya Tambahan Khusus Menu Samping (Sidebar) -->
+  <style>
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .btn-menu-sidebar {
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      color: inherit;
+      padding: 0.45rem 0.85rem;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 0.9rem;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      transition: background 0.2s ease;
+    }
+
+    .btn-menu-sidebar:hover {
+      background: rgba(255, 255, 255, 0.22);
+    }
+
+    /* Overlay & Drawer Menu Samping */
+    .sidebar-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.55);
+      backdrop-filter: blur(3px);
+      z-index: 998;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.25s ease, visibility 0.25s ease;
+    }
+
+    .sidebar-overlay.open {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .sidebar-drawer {
+      position: fixed;
+      top: 0;
+      right: 0;
+      width: min(320px, 85vw);
+      height: 100vh;
+      background: #0f172a;
+      color: #f8fafc;
+      z-index: 999;
+      padding: 1.5rem;
+      overflow-y: auto;
+      transform: translateX(100%);
+      transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      box-shadow: -8px 0 24px rgba(0, 0, 0, 0.3);
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    .sidebar-drawer.open {
+      transform: translateX(0);
+    }
+
+    .sidebar-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      padding-bottom: 1rem;
+    }
+
+    .sidebar-title {
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin: 0;
+    }
+
+    .btn-close-sidebar {
+      background: transparent;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      color: #f8fafc;
+      border-radius: 6px;
+      padding: 0.25rem 0.6rem;
+      cursor: pointer;
+      font-size: 1rem;
+    }
+
+    .sidebar-group-title {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #94a3b8;
+      margin-bottom: 0.6rem;
+      font-weight: 700;
+    }
+
+    .sidebar-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+    }
+
+    .sidebar-list a {
+      display: block;
+      padding: 0.5rem 0.75rem;
+      border-radius: 8px;
+      color: #e2e8f0;
+      text-decoration: none;
+      font-size: 0.92rem;
+      line-height: 1.4;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+
+    .sidebar-list a:hover {
+      background: rgba(255, 255, 255, 0.1);
+      color: #38bdf8;
+    }
+
+    .sidebar-post-meta {
+      display: block;
+      font-size: 0.72rem;
+      color: #94a3b8;
+      margin-top: 0.15rem;
+    }
+  </style>
 </head>
 <body>
 
@@ -68,12 +171,47 @@
   <header>
     <div class="container nav-wrap">
       <a href="index.html" class="brand">Teras Didik<span>.</span></a>
-      <nav aria-label="Navigasi utama">
-        <a href="#topik">Topik</a>
-        <a href="tentang.html">Tentang</a>
-      </nav>
+      <div class="header-actions">
+        <nav aria-label="Navigasi utama">
+          <a href="#topik">Topik</a>
+          <a href="tentang.html">Tentang</a>
+        </nav>
+        <button type="button" class="btn-menu-sidebar" id="btn-open-sidebar" aria-expanded="false" aria-controls="sidebar-menu">
+          &#9776; Menu
+        </button>
+      </div>
     </div>
   </header>
+
+  <!-- Overlay & Menu Samping (SEO-Friendly Semantik <aside>) -->
+  <div class="sidebar-overlay" id="sidebar-overlay" aria-hidden="true"></div>
+  <aside class="sidebar-drawer" id="sidebar-menu" aria-label="Menu Samping Navigasi dan Postingan">
+    <div class="sidebar-top">
+      <h2 class="sidebar-title">Jelajah Teras Didik</h2>
+      <button type="button" class="btn-close-sidebar" id="btn-close-sidebar" aria-label="Tutup menu samping">&times;</button>
+    </div>
+
+    <!-- Daftar Halaman Statis -->
+    <nav aria-label="Daftar Halaman">
+      <div class="sidebar-group-title">Halaman Utama</div>
+      <ul class="sidebar-list" id="sidebar-pages-list">
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="tentang.html">Tentang Teras Didik</a></li>
+      </ul>
+    </nav>
+
+    <!-- Daftar Postingan Terbaru (Otomatis terisi dari script) -->
+    <nav aria-label="Daftar Postingan">
+      <div class="sidebar-group-title">Postingan &amp; Materi</div>
+      <ul class="sidebar-list" id="sidebar-posts-list">
+        <!-- Fallback statis untuk crawler SEO -->
+        <li><a href="materi-urutan-planet-tata-surya.html">Mengenal Urutan Planet di Tata Surya</a></li>
+        <li><a href="teknologi-media-interaktif.html">Belajar Lebih Hidup Lewat Media Interaktif</a></li>
+        <li><a href="karakter-kebiasaan-membaca.html">Membangun Kebiasaan Membaca Tanpa Memaksa</a></li>
+        <li><a href="wawasan-transformasi-belajar.html">Jejak Transformasi Cara Belajar dari Masa ke Masa</a></li>
+      </ul>
+    </nav>
+  </aside>
 
   <main class="container">
     <!-- Hero -->
@@ -102,40 +240,14 @@
         </div>
 
         <div class="grid" id="topic-grid">
+          <!-- Fallback konten awal ramah SEO (akan dirender ulang sesuai data terbaru di script) -->
           <article class="card" data-category="materi">
             <div>
               <div class="card-tag">Materi Belajar</div>
               <h3>Mengenal Urutan Planet di Tata Surya</h3>
               <p>Memahami ciri utama setiap planet dan perbedaan planet dalam serta planet luar.</p>
             </div>
-            <a href="#topik" class="card-link">Pelajari topik &rarr;</a>
-          </article>
-
-          <article class="card" data-category="teknologi">
-            <div>
-              <div class="card-tag">Teknologi Pendidikan</div>
-              <h3>Belajar Lebih Hidup Lewat Media Interaktif</h3>
-              <p>Bagaimana alat bantu visual dan media digital memudahkan pemahaman konsep abstrak.</p>
-            </div>
-            <a href="#topik" class="card-link">Pelajari topik &rarr;</a>
-          </article>
-
-          <article class="card" data-category="karakter">
-            <div>
-              <div class="card-tag">Karakter &amp; Psikologi</div>
-              <h3>Membangun Kebiasaan Membaca Tanpa Memaksa</h3>
-              <p>Pendekatan psikologis sederhana untuk menumbuhkan rasa ingin tahu dan fokus belajar.</p>
-            </div>
-            <a href="#topik" class="card-link">Pelajari topik &rarr;</a>
-          </article>
-
-          <article class="card" data-category="wawasan">
-            <div>
-              <div class="card-tag">Wawasan &amp; Sejarah</div>
-              <h3>Jejak Transformasi Cara Belajar dari Masa ke Masa</h3>
-              <p>Mengenal perubahan sistem dan arah dunia pendidikan hingga era pembelajaran modern.</p>
-            </div>
-            <a href="#topik" class="card-link">Pelajari topik &rarr;</a>
+            <a href="materi-urutan-planet-tata-surya.html" class="card-link">Pelajari topik &rarr;</a>
           </article>
         </div>
       </div>
@@ -161,59 +273,221 @@
   </footer>
 
   <script>
-    // 1. Fitur Filter Kategori Topik
-    const filterButtons = document.querySelectorAll('.filter-btn[data-filter]');
-    const cards = document.querySelectorAll('.card');
+    // =========================================================================
+    // 1. PUSAT DATA HALAMAN & POSTINGAN (TAMBAH HALAMAN/ARTIKEL DI SINI)
+    // =========================================================================
+    const SITE_BASE_URL = "https://jully26715-blip.github.io/teras-didik/";
+
+    // Tambahkan halaman statis baru di array ini (contoh: Glosarium, Kontak, Pustaka)
+    const DAFTAR_HALAMAN = [
+      { title: "Beranda", url: "index.html" },
+      { title: "Tentang Teras Didik", url: "tentang.html" }
+      // Contoh menambah halaman baru:
+      // { title: "Glosarium Pendidikan", url: "glosarium.html" }
+    ];
+
+    // Tambahkan postingan/artikel baru di array ini
+    // Pilihan category: "materi" | "teknologi" | "karakter" | "wawasan"
+    const DAFTAR_POSTINGAN = [
+      {
+        title: "Mengenal Urutan Planet di Tata Surya",
+        url: "materi-urutan-planet-tata-surya.html",
+        category: "materi",
+        categoryLabel: "Materi Belajar",
+        description: "Memahami ciri utama setiap planet dan perbedaan planet dalam serta planet luar.",
+        datePublished: "2026-12-01"
+      },
+      {
+        title: "Belajar Lebih Hidup Lewat Media Interaktif",
+        url: "teknologi-media-interaktif.html",
+        category: "teknologi",
+        categoryLabel: "Teknologi Pendidikan",
+        description: "Bagaimana alat bantu visual dan media digital memudahkan pemahaman konsep abstrak.",
+        datePublished: "2026-12-04"
+      },
+      {
+        title: "Membangun Kebiasaan Membaca Tanpa Memaksa",
+        url: "karakter-kebiasaan-membaca.html",
+        category: "karakter",
+        categoryLabel: "Karakter & Psikologi",
+        description: "Pendekatan psikologis sederhana untuk menumbuhkan rasa ingin tahu dan fokus belajar.",
+        datePublished: "2026-12-08"
+      },
+      {
+        title: "Jejak Transformasi Cara Belajar dari Masa ke Masa",
+        url: "wawasan-transformasi-belajar.html",
+        category: "wawasan",
+        categoryLabel: "Wawasan & Sejarah",
+        description: "Mengenal perubahan sistem dan arah dunia pendidikan hingga era pembelajaran modern.",
+        datePublished: "2026-12-11"
+      }
+      // Contoh menambah postingan baru:
+      // {
+      //   title: "Judul Postingan Baru Kamu",
+      //   url: "slug-postingan-baru.html",
+      //   category: "materi",
+      //   categoryLabel: "Materi Belajar",
+      //   description: "Ringkasan singkat isi artikel (120-155 karakter) untuk kartu & SEO.",
+      //   datePublished: "2026-12-12"
+      // }
+    ];
+
+    // =========================================================================
+    // 2. RENDER OTOMATIS MENU SAMPING, KARTU ARTIKEL & SCHEMA SEO
+    // =========================================================================
+    function renderKontenDanSEO() {
+      const pagesListEl = document.getElementById("sidebar-pages-list");
+      const postsListEl = document.getElementById("sidebar-posts-list");
+      const topicGridEl = document.getElementById("topic-grid");
+
+      // Render Daftar Halaman di Menu Samping
+      if (pagesListEl) {
+        pagesListEl.innerHTML = DAFTAR_HALAMAN.map(
+          (page) => `<li><a href="${page.url}">${page.title}</a></li>`
+        ).join("");
+      }
+
+      // Render Daftar Postingan di Menu Samping
+      if (postsListEl) {
+        postsListEl.innerHTML = DAFTAR_POSTINGAN.map(
+          (post) => `
+            <li>
+              <a href="${post.url}">
+                ${post.title}
+                <span class="sidebar-post-meta">${post.categoryLabel}</span>
+              </a>
+            </li>
+          `
+        ).join("");
+      }
+
+      // Render Kartu Artikel di Beranda
+      if (topicGridEl) {
+        topicGridEl.innerHTML = DAFTAR_POSTINGAN.map(
+          (post) => `
+            <article class="card" data-category="${post.category}">
+              <div>
+                <div class="card-tag">${post.categoryLabel}</div>
+                <h3>${post.title}</h3>
+                <p>${post.description}</p>
+              </div>
+              <a href="${post.url}" class="card-link">Pelajari topik &rarr;</a>
+            </article>
+          `
+        ).join("");
+      }
+
+      // Perbarui Schema.org JSON-LD secara otomatis agar sinkron dengan postingan baru
+      const schemaScript = document.getElementById("seo-schema");
+      if (schemaScript) {
+        const schemaData = {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebSite",
+              "@id": `${SITE_BASE_URL}#website`,
+              "name": "Teras Didik",
+              "url": SITE_BASE_URL,
+              "inLanguage": "id-ID",
+              "description": "Ruang eksplorasi ilmu pengetahuan, materi pembelajaran, teknologi pendidikan, karakter belajar, serta wawasan dan sejarah pendidikan."
+            },
+            {
+              "@type": "ItemList",
+              "name": "Daftar Postingan Teras Didik",
+              "itemListElement": DAFTAR_POSTINGAN.map((post, index) => ({
+                "@type": "ListItem",
+                "position": index + 1,
+                "name": post.title,
+                "url": `${SITE_BASE_URL}${post.url}`
+              }))
+            }
+          ]
+        };
+        schemaScript.textContent = JSON.stringify(schemaData);
+      }
+    }
+
+    renderKontenDanSEO();
+
+    // =========================================================================
+    // 3. KONTROL BUKA / TUTUP MENU SAMPING (SIDEBAR)
+    // =========================================================================
+    const btnOpenSidebar = document.getElementById("btn-open-sidebar");
+    const btnCloseSidebar = document.getElementById("btn-close-sidebar");
+    const sidebarMenu = document.getElementById("sidebar-menu");
+    const sidebarOverlay = document.getElementById("sidebar-overlay");
+
+    function bukaSidebar() {
+      sidebarMenu.classList.add("open");
+      sidebarOverlay.classList.add("open");
+      btnOpenSidebar.setAttribute("aria-expanded", "true");
+      sidebarOverlay.setAttribute("aria-hidden", "false");
+    }
+
+    function tutupSidebar() {
+      sidebarMenu.classList.remove("open");
+      sidebarOverlay.classList.remove("open");
+      btnOpenSidebar.setAttribute("aria-expanded", "false");
+      sidebarOverlay.setAttribute("aria-hidden", "true");
+    }
+
+    btnOpenSidebar?.addEventListener("click", bukaSidebar);
+    btnCloseSidebar?.addEventListener("click", tutupSidebar);
+    sidebarOverlay?.addEventListener("click", tutupSidebar);
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") tutupSidebar();
+    });
+
+    // =========================================================================
+    // 4. FITUR FILTER KATEGORI TOPIK
+    // =========================================================================
+    const filterButtons = document.querySelectorAll(".filter-btn[data-filter]");
 
     filterButtons.forEach((btn) => {
-      btn.addEventListener('click', () => {
-        filterButtons.forEach((b) => b.classList.remove('active'));
-        btn.classList.add('active');
+      btn.addEventListener("click", () => {
+        filterButtons.forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
 
-        const selected = btn.getAttribute('data-filter');
+        const selected = btn.getAttribute("data-filter");
+        const cards = document.querySelectorAll("#topic-grid .card");
+
         cards.forEach((card) => {
-          const category = card.getAttribute('data-category');
-          if (selected === 'semua' || category === selected) {
-            card.style.display = 'flex';
-          } else {
-            card.style.display = 'none';
-          }
+          const category = card.getAttribute("data-category");
+          card.style.display = (selected === "semua" || category === selected) ? "flex" : "none";
         });
       });
     });
 
-    // 2. Fitur Ganti & Simpan Gambar Background Sendiri
-    const bgUpload = document.getElementById('bg-upload');
-    const btnChangeBg = document.getElementById('btn-change-bg');
-    const btnResetBg = document.getElementById('btn-reset-bg');
+    // =========================================================================
+    // 5. FITUR GANTI & SIMPAN GAMBAR BACKGROUND SENDIRI
+    // =========================================================================
+    const bgUpload = document.getElementById("bg-upload");
+    const btnChangeBg = document.getElementById("btn-change-bg");
+    const btnResetBg = document.getElementById("btn-reset-bg");
 
     function terapkanBackground(imageData) {
-      document.documentElement.style.setProperty('--custom-bg', `url("${imageData}")`);
-      if (btnResetBg) btnResetBg.style.display = 'inline-block';
+      document.documentElement.style.setProperty("--custom-bg", `url("${imageData}")`);
+      if (btnResetBg) btnResetBg.style.display = "inline-block";
     }
 
-    const savedBg = localStorage.getItem('teras_didik_custom_bg');
+    const savedBg = localStorage.getItem("teras_didik_custom_bg");
     if (savedBg) {
       terapkanBackground(savedBg);
     }
 
     if (btnChangeBg && bgUpload) {
-      btnChangeBg.addEventListener('click', () => {
-        bgUpload.click();
-      });
-
-      bgUpload.addEventListener('change', (e) => {
+      btnChangeBg.addEventListener("click", () => bgUpload.click());
+      bgUpload.addEventListener("change", (e) => {
         const file = e.target.files[0];
         if (!file) return;
-
         const reader = new FileReader();
         reader.onload = function (event) {
           const imageData = event.target.result;
           terapkanBackground(imageData);
           try {
-            localStorage.setItem('teras_didik_custom_bg', imageData);
+            localStorage.setItem("teras_didik_custom_bg", imageData);
           } catch (err) {
-            console.warn('Gambar diterapkan untuk sesi saat ini.');
+            console.warn("Gambar diterapkan untuk sesi saat ini.");
           }
         };
         reader.readAsDataURL(file);
@@ -221,11 +495,11 @@
     }
 
     if (btnResetBg) {
-      btnResetBg.addEventListener('click', () => {
-        document.documentElement.style.removeProperty('--custom-bg');
-        localStorage.removeItem('teras_didik_custom_bg');
-        if (bgUpload) bgUpload.value = '';
-        btnResetBg.style.display = 'none';
+      btnResetBg.addEventListener("click", () => {
+        document.documentElement.style.removeProperty("--custom-bg");
+        localStorage.removeItem("teras_didik_custom_bg");
+        if (bgUpload) bgUpload.value = "";
+        btnResetBg.style.display = "none";
       });
     }
   </script>

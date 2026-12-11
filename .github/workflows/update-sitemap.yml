@@ -1,0 +1,64 @@
+name: Auto Generate Sitemap
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "**/*.html"
+      - ".github/workflows/update-sitemap.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  build-sitemap:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate sitemap.xml
+        run: |
+          BASE_URL="https://jully26715-blip.github.io/teras-didik"
+          LASTMOD=$(date -u +"%Y-%m-%d")
+
+          {
+            echo '<?xml version="1.0" encoding="UTF-8"?>'
+            echo '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+
+            find . -maxdepth 3 -type f -name "*.html" ! -path "./.git/*" | sort | while read -r filepath; do
+              clean_path="${filepath#./}"
+
+              if [ "$clean_path" = "index.html" ]; then
+                loc="${BASE_URL}/"
+                priority="1.0"
+              elif [ "$clean_path" = "tentang.html" ]; then
+                loc="${BASE_URL}/${clean_path}"
+                priority="0.8"
+              else
+                loc="${BASE_URL}/${clean_path}"
+                priority="0.9"
+              fi
+
+              echo "  <url>"
+              echo "    <loc>${loc}</loc>"
+              echo "    <lastmod>${LASTMOD}</lastmod>"
+              echo "    <priority>${priority}</priority>"
+              echo "  </url>"
+            done
+
+            echo '</urlset>'
+          } > sitemap.xml
+
+      - name: Commit and push sitemap.xml
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add sitemap.xml
+          if git diff --staged --quiet; then
+            echo "Tidak ada perubahan pada sitemap.xml"
+          else
+            git commit -m "chore: perbarui sitemap.xml otomatis"
+            git push
+          fi
